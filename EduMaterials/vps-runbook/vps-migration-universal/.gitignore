@@ -1,0 +1,12 @@
+# Local machine-specific settings; keep only vps-migration.conf.example in public repos.
+vps-migration.conf
+
+# Encrypted and plaintext backups.
+*.tar.gz.gpg
+*.tar.gz
+*.gpg
+vps-backups/
+
+# Local test extractions and transient files.
+backup-extracted/
+*.tmp

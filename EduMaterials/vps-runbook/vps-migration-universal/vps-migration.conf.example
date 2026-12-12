@@ -1,0 +1,21 @@
+# Universal VPS migration configuration
+# Copy this file to vps-migration.conf and edit the values for YOUR VPS.
+# This file contains configuration only, not passwords or private keys.
+
+ADMIN_USER="vpnadmin"
+ADMIN_GROUP="vpnadmin"
+ADMIN_UID="1000"
+ADMIN_GID="1000"
+ADMIN_HOME="/home/vpnadmin"
+
+# SSH on the source and target VPS must use the same port for a minimal client change.
+SSH_PORT="22"
+
+# WireGuard server settings. Keep these identical on source and target.
+WG_IF="wg0"
+WG_PORT="51820"
+WG_SERVER_ADDR="10.66.66.1/24"
+VPN_NET="10.66.66.0/24"
+
+# Working directory is created under ADMIN_HOME.
+WORK_DIR_NAME="vps-migration"
