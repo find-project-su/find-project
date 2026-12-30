@@ -1,0 +1,1 @@
+"""PowerSignSystem (PSS) — пакет проекта."""

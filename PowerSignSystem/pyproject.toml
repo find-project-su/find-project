@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powersignsystem"
+version = "0.1.0"
+description = "Исследование рыночных данных и система обнаружения статистических закономерностей в ценовой динамике для определения торговых точек входа"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pss*"]

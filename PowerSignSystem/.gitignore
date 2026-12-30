@@ -1,3 +1,32 @@
 # to ignore folders and files
 venv/
 __pycache__/
+
+# Python virtual environments
+.venv/
+env/
+ENV/
+
+# Python bytecode
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local data (datasets are not tracked in Git)
+/data/raw/*
+!/data/raw/.gitkeep
+/data/interim/*
+!/data/interim/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+
+# Local configuration files with secrets
+.env
+.env.*
