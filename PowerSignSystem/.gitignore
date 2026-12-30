@@ -1,0 +1,3 @@
+# to ignore folders and files
+venv/
+__pycache__/
